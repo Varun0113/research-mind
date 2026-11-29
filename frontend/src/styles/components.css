@@ -1,0 +1,39 @@
+/* Component Level Style Extensions - Academic Lavender Theme */
+
+.evidence-marker {
+  position: relative;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--color-border);
+  transition: border-color 0.2s ease;
+}
+
+.evidence-marker:hover,
+.evidence-marker.active {
+  border-left-color: var(--color-primary);
+}
+
+.evidence-marker-dot {
+  position: absolute;
+  left: -5px;
+  top: 0.5rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: var(--color-surface-high);
+  transition: background-color 0.2s ease;
+}
+
+.evidence-marker:hover .evidence-marker-dot,
+.evidence-marker.active .evidence-marker-dot {
+  background-color: var(--color-primary);
+  box-shadow: 0 0 8px rgba(var(--color-primary-rgb), 0.6);
+}
+
+.evidence-marker-dot.tertiary {
+  background-color: var(--color-surface-high);
+}
+.evidence-marker:hover .evidence-marker-dot.tertiary,
+.evidence-marker.active .evidence-marker-dot.tertiary {
+  background-color: var(--color-warning);
+  box-shadow: 0 0 8px rgba(var(--color-warning-rgb), 0.6);
+}

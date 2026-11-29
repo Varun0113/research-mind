@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Background Badge -->
+  <rect width="32" height="32" rx="7" fill="#17161C" stroke="#393642" stroke-width="1.5"/>
+  
+  <!-- Document / Research Paper Body -->
+  <path d="M8 7C8 5.89543 8.89543 5 10 5H19L24 10V25C24 26.1046 23.1046 27 22 27H10C8.89543 27 8 26.1046 8 25V7Z" fill="#1E1D24" stroke="#A799FF" stroke-width="1.5" stroke-linejoin="round"/>
+  
+  <!-- Document Folded Corner -->
+  <path d="M19 5V10H24" stroke="#A799FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- NLP Intelligence Neural Nodes & Signal Lines -->
+  <!-- Top line / node -->
+  <circle cx="12" cy="14" r="1.5" fill="#7770B5"/>
+  <line x1="13.5" y1="14" x2="20" y2="14" stroke="#A799FF" stroke-width="1.2" stroke-linecap="round"/>
+  
+  <!-- Middle neural connection -->
+  <line x1="12" y1="15.5" x2="16" y2="19" stroke="#7770B5" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="16" cy="19" r="1.5" fill="#A799FF"/>
+  <line x1="17.5" y1="19" x2="20" y2="19" stroke="#A799FF" stroke-width="1.2" stroke-linecap="round"/>
+  
+  <!-- Bottom line / node -->
+  <circle cx="12" cy="23" r="1.5" fill="#B9A81D"/>
+  <line x1="13.5" y1="23" x2="18" y2="23" stroke="#A8D5BA" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

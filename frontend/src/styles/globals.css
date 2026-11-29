@@ -1,0 +1,236 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+/* Material symbols font helper - correctly scoped with standard properties */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: 'liga';
+  -webkit-font-feature-settings: 'liga';
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-outlined.fill,
+.material-symbols-outlined[data-weight="fill"] {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Headings with Space Grotesk */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headline);
+  color: var(--color-text-primary);
+  letter-spacing: -0.015em;
+}
+
+/* Research content with Source Serif 4 */
+.font-content-body, .prose-research {
+  font-family: var(--font-serif);
+  line-height: 1.7;
+}
+
+/* Technical Monospace with JetBrains Mono */
+.font-mono-label, code, kbd, samp, pre {
+  font-family: var(--font-mono);
+}
+
+/* Focus visible outlines for accessibility */
+*:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* Default form inputs styling */
+input, select, textarea {
+  font-family: var(--font-family);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--color-focus);
+  box-shadow: 0 0 0 1px var(--color-focus);
+  outline: none;
+}
+
+/* Custom Scrollbars matching Academic Lavender */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-high);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-active);
+}
+
+/* Editorial Evidence Margin */
+.evidence-margin {
+  margin-left: 48px;
+}
+
+/* Upload Area Diagonal Stripe Pattern */
+.upload-area-pattern {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 10px,
+    rgba(var(--color-primary-rgb), 0.04) 10px,
+    rgba(var(--color-primary-rgb), 0.04) 20px
+  );
+}
+
+/* Glass Panels in Academic Lavender */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.glass-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.glass-card:hover {
+  border-color: var(--color-border-active);
+}
+
+/* Shimmer Animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(var(--color-surface-rgb), 0.8) 25%,
+    rgba(var(--color-surface-high-rgb), 0.8) 50%,
+    rgba(var(--color-surface-rgb), 0.8) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s infinite ease-in-out;
+}
+
+/* ============================================================
+   Chart Tooltips (Dark Theme Visibility & Contrast)
+   ============================================================ */
+
+.dark .recharts-default-tooltip,
+[data-theme="dark"] .recharts-default-tooltip {
+  background-color: var(--chart-tooltip-bg, #25232D) !important;
+  border: 1px solid var(--chart-tooltip-border, #625A88) !important;
+  border-radius: 4px !important;
+  color: var(--chart-tooltip-text, #F4F1FF) !important;
+  box-shadow: 0 8px 24px -2px rgba(0, 0, 0, 0.75), 0 0 12px rgba(98, 90, 136, 0.3) !important;
+  padding: 8px 12px !important;
+}
+
+.dark .recharts-tooltip-label,
+[data-theme="dark"] .recharts-tooltip-label {
+  color: var(--chart-tooltip-secondary, #CDC8DC) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  margin-bottom: 4px !important;
+}
+
+.dark .recharts-tooltip-item,
+[data-theme="dark"] .recharts-tooltip-item {
+  color: var(--chart-tooltip-text, #F4F1FF) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 11px !important;
+  padding-top: 2px !important;
+  padding-bottom: 2px !important;
+}
+
+.dark .recharts-tooltip-item-name,
+[data-theme="dark"] .recharts-tooltip-item-name {
+  color: var(--chart-tooltip-secondary, #CDC8DC) !important;
+  font-weight: 500 !important;
+}
+
+.dark .recharts-tooltip-item-value,
+[data-theme="dark"] .recharts-tooltip-item-value {
+  color: var(--chart-tooltip-text, #F4F1FF) !important;
+  font-weight: 700 !important;
+}
+
+.dark .recharts-tooltip-item-separator,
+[data-theme="dark"] .recharts-tooltip-item-separator {
+  color: var(--color-primary, #A799FF) !important;
+  padding: 0 4px !important;
+}
+
+/* Plotly / SVG hoverlayer tooltips in dark theme */
+.dark .hoverlayer .hovertext rect,
+[data-theme="dark"] .hoverlayer .hovertext rect {
+  fill: var(--chart-tooltip-bg, #25232D) !important;
+  stroke: var(--chart-tooltip-border, #625A88) !important;
+}
+
+.dark .hoverlayer .hovertext text,
+[data-theme="dark"] .hoverlayer .hovertext text {
+  fill: var(--chart-tooltip-text, #F4F1FF) !important;
+  font-family: var(--font-mono) !important;
+}
+
